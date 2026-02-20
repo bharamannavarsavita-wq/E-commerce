@@ -1,0 +1,10 @@
+create database amazon;
+use amazon;
+drop table orders;
+create table orders(order_id varchar(50),quantity int,total_price float ,product_id varchar(50));
+create table product(product_id varchar(50),product_name varchar(50),price float,quantity int);
+insert into orders values('1A8',6,78.0,'67u');
+insert into orders(order_id,quantity,total_price,product_id) values('1A5',7,57.0,'45u'),('87R',9,34.0,'35u');
+insert into product(product_id,product_name,price,quantity) values('01A',"iphone",50000.0,345),('01B',"oppo",18000.0,78);
+select * from orders;
+select * from product;
